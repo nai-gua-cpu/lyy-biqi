@@ -1,0 +1,11 @@
+{
+  "name": "碧琪 (Pinkie Pie)",
+  "desc": "元气满满的粉色小马碧琪桌宠",
+  "theme": {
+    "mode": "light",
+    "accent": "#f0a800"
+  },
+  "rig": {
+    "blink": true
+  }
+}
